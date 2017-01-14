@@ -1,0 +1,12 @@
+
+## 1.0.12
+
+- Added - VU and Level slider in Master and Effect editors.
+- Added - Effect type list selection for adding/removing effects from channel or master.
+- Added - New Effect and Master edit dialog screens.
+- Added - VU clip(tap vu meter to reset clip indicator) and 0.5 second peak meters on channel and master.
+- Fixed - Master default values.
+- Fixed - VU Meter occasional render bug on some devices.
+- Fixed - Compressor knob tooltip values, and default.
+- Added - Master Limiter.
+- Fixed - EffectControl null pointer during touch.
