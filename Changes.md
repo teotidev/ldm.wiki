@@ -1,6 +1,7 @@
 
 ## 1.0.12
 
+- Added - Tap Master VU to reset all channel clips.
 - Added - VU and Level slider in Master and Effect editors.
 - Added - Effect type list selection for adding/removing effects from channel or master.
 - Added - New Effect and Master edit dialog screens.
