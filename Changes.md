@@ -1,6 +1,7 @@
 
 ## 1.0.12
 
+- Added - Actions clear selected measure, selected channel measure pattern data.
 - Fixed - Increase max BPM to 250.
 - Added - Tap Master VU to reset all channel clips.
 - Added - VU and Level slider in Master and Effect editors.
