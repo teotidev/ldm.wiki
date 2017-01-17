@@ -1,11 +1,11 @@
 
-## 1.0.12
+## 1.0.13 [01-17-2017]
 
 - Fixed - Back button works correctly with Pattern, Master and Effects dialogs.
 - Added - Export .pcmsynth 3.2 compatibility warning on export.
 - Fixed - Startup double select kit if project was deleted or missing.
 
-## 1.0.12
+## 1.0.12 [01-15-2017]
 
 - Added - Actions clear selected measure, selected channel measure pattern data.
 - Fixed - Increase max BPM to 250.
