@@ -1,4 +1,9 @@
 
+## 1.0.14 [01-18-2017]
+
+- Added - Settings > Dialog > Warnings option to turn pattern/effect edit warning dialogs off.
+- Added - dock/pin ability to right drawer.
+
 ## 1.0.13 [01-17-2017]
 
 - Fixed - Back button works correctly with Pattern, Master and Effects dialogs.
