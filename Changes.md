@@ -1,8 +1,10 @@
 
 ## 1.0.14 [01-18-2017]
 
+- Added Demo - Ability to load a new kit without restarting app.
 - Added - Settings > Dialog > Warnings option to turn pattern/effect edit warning dialogs off.
 - Added - dock/pin ability to right drawer.
+- Fixed - Regression with new project, load kit loop.
 
 ## 1.0.13 [01-17-2017]
 
