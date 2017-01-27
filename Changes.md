@@ -1,3 +1,7 @@
+## 1.0.15 [01-27-2017]
+
+- Added - 606 Kit 1, 707 Kit 1
+- Fixed - Preview channel sample tap sounds consistently.
 
 ## 1.0.14 [01-18-2017]
 
