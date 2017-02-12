@@ -1,3 +1,8 @@
+## 1.0.15 [02-12-2017]
+
+- Removed 3.2 Export Preset warning dialog.
+- Fixed - High and Band pass tooltips were switched.
+
 ## 1.0.15 [01-27-2017]
 
 - Added - 606 Kit 1, 707 Kit 1
