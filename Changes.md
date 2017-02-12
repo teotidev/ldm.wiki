@@ -1,4 +1,4 @@
-## 1.0.15 [02-12-2017]
+## 1.0.16 [UNRLEASED]
 
 - Removed 3.2 Export Preset warning dialog.
 - Fixed - High and Band pass tooltips were switched.
