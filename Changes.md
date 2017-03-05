@@ -1,7 +1,10 @@
 ## 1.0.16 [UNRLEASED]
 
+- Added - FileDialog Long press file actions (new directory, rename, delete file).
+- Fixed - Restore right drawer pinned state.
+- Fixed - Master EQ, Limiter bypass.
 - Removed 3.2 Export Preset warning dialog.
-- Fixed - High and Band pass tooltips were switched.
+- Fixed - High and Bandpass tooltips.
 
 ## 1.0.15 [01-27-2017]
 
