@@ -1,5 +1,8 @@
-## 1.0.16 [UNRLEASED]
+## 1.0.17 [UNRLEASED]
 
+## 1.0.16 [03-06-2017]
+
+- Fixed various crash bugs in UI.
 - Added - FileDialog Long press file actions (new directory, rename, delete file).
 - Fixed - Restore right drawer pinned state.
 - Fixed - Master EQ, Limiter bypass.
