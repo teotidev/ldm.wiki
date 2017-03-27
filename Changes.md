@@ -1,5 +1,7 @@
 ## 1.0.17 [UNRLEASED]
 
+- Fixed - MIDI export dialog was not dismissed.
+
 ## 1.0.16 [03-06-2017]
 
 - Fixed various crash bugs in UI.
