@@ -1,4 +1,14 @@
-## 1.0.17 [UNRLEASED]
+## 1.1.x [UNRELEASED]
+
+- Full immersive mode.
+- Improved UI performance, touch interaction and memory.
+- Added .nomedia to Samples, Presets, Exports.
+- Remove effect warning dialog added.
+- Default velocity value in right drawer.
+- Caustic PCMSynth preset export to use wrap option dialog.
+- Load multiple sample browser.
+
+## 1.0.17 [03-27-2017]
 
 - Fixed - MIDI export dialog was not dismissed.
 
