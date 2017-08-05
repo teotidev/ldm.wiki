@@ -1,4 +1,6 @@
-## 1.1.x [UNRELEASED]
+## 1.2.x [UNRELEASED]
+
+## 1.1.x [08-02-2017]
 
 - Full immersive mode.
 - Improved UI performance, touch interaction and memory.
