@@ -2,6 +2,7 @@
 
 ## 1.1.x [08-02-2017]
 
+- Added 3/4 time signature.
 - Full immersive mode.
 - Improved UI performance, touch interaction and memory.
 - Added .nomedia to Samples, Presets, Exports.
