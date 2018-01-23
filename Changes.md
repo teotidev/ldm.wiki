@@ -1,5 +1,11 @@
 ## 1.2.x [UNRELEASED]
 
+## 1.2.0 [01-18-2018]
+
+- Added - In app UI Help System located in Main menu.
+- Added - Control and State change Status Screen
+- Added - Settings > UI > Screen Status Up Duration UI setting for the time the status screen is visible.
+
 ## 1.1.x [08-02-2017]
 
 - Added 3/4 time signature.
